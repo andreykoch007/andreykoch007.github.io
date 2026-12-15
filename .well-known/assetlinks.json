@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.andreykoch007.flashcards",
+        "sha256_cert_fingerprints": ["41:20:29:45:7A:34:F2:D9:7A:EF:48:3D:F0:AE:34:B0:B3:0C:AA:D0:FD:3D:3F:56:10:F9:9B:0F:C1:6D:F3:1D"]
+      }
+    }]
